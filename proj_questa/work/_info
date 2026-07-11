@@ -1,0 +1,210 @@
+m255
+K4
+z2
+Z0 !s12c _opt
+Z1 !s99 nomlopt
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+!s11f vlog 2024.3 2024.09, Sep 10 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z2 dC:/quartus/aritmetica_digital/t5_fp_sum/proj_questa
+T_opt
+!s110 1783750604
+V8:ilmRC>;GY@^_=Uk1W=e2
+04 11 4 work tb_fp_adder fast 0
+=1-200b746dff95-6a51dfcb-34-4e6c
+R1
+!s12f OEM100
+!s12b OEM100
+!s124 OEM10U22 
+!s135 nogc
+o-quiet -auto_acc_if_foreign -work work -g VECTOR_FILE=\"../src/tb/f16_vectors_add.txt\"
+Z3 tCvgOpt 0
+n@_opt
+OL;O;2024.3;79
+vfp_add
+2../src/ppa.sv|../src/lzc.sv|../src/sign_logic.sv|../src/round_logic.sv|../src/fp_add.sv|../src/tb/tb_fp_adder.sv
+Z4 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+!s110 1783747762
+!i10b 1
+!s100 Z3`5aeHRDDI[T_aBhBT>M1
+I@WEe7T_2G3D`TJ4P45_aW1
+S1
+R2
+w1783747357
+8../src/fp_add.sv
+F../src/fp_add.sv
+!i122 0
+L0 1 201
+Z5 VDg1SIo80bB@j0V0VzS_@n1
+Z6 OL;L;2024.3;79
+r1
+!s85 0
+31
+!s108 1783747761.000000
+!s107 ../src/tb/tb_fp_adder.sv|../src/fp_add.sv|../src/round_logic.sv|../src/sign_logic.sv|../src/lzc.sv|../src/ppa.sv|
+!s90 -sv|../src/ppa.sv|../src/lzc.sv|../src/sign_logic.sv|../src/round_logic.sv|../src/fp_add.sv|../src/tb/tb_fp_adder.sv|
+!i113 0
+Z7 o-sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R3
+vfp_adder
+Z8 2../src/ppa.sv|../src/lzc.sv|../src/sign_logic.sv|../src/round_logic.sv|../src/fp_adder.sv|../src/tb/tb_fp_adder.sv
+R4
+Z9 !s110 1783750602
+!i10b 1
+!s100 XIZh@kF]7UVklD7GN`0HR1
+IWO<fl_VXlG>a39S4BaoOB1
+S1
+R2
+w1783750581
+8../src/fp_adder.sv
+F../src/fp_adder.sv
+!i122 10
+L0 1 249
+R5
+R6
+r1
+!s85 0
+31
+Z10 !s108 1783750601.000000
+Z11 !s107 ../src/tb/tb_fp_adder.sv|../src/fp_adder.sv|../src/round_logic.sv|../src/sign_logic.sv|../src/lzc.sv|../src/ppa.sv|
+Z12 !s90 -sv|../src/ppa.sv|../src/lzc.sv|../src/sign_logic.sv|../src/round_logic.sv|../src/fp_adder.sv|../src/tb/tb_fp_adder.sv|
+!i113 0
+R7
+R3
+vlzc
+R8
+R4
+R9
+!i10b 1
+!s100 ?[gmMMA<>k3Ji=FKJDeCG2
+IJH1L8V2TlVncODkG`Z]gi3
+S1
+R2
+w1783652981
+8../src/lzc.sv
+F../src/lzc.sv
+!i122 10
+L0 10 44
+R5
+R6
+r1
+!s85 0
+31
+R10
+R11
+R12
+!i113 0
+R7
+R3
+vppa
+R8
+R4
+R9
+!i10b 1
+!s100 aoEiHLC4Eo5aOlfEmdE7A0
+IiEc]:CQb<fY>VTgGT`Lk11
+S1
+R2
+w1783711599
+8../src/ppa.sv
+F../src/ppa.sv
+!i122 10
+L0 1 69
+R5
+R6
+r1
+!s85 0
+31
+R10
+R11
+R12
+!i113 0
+R7
+R3
+vround_logic
+R8
+R4
+R9
+!i10b 1
+!s100 h`dXYkB=`Z1_m3d>FmBZo0
+IjknMYSmHC[N45A`eAoZoi3
+S1
+R2
+w1783745506
+8../src/round_logic.sv
+F../src/round_logic.sv
+!i122 10
+L0 19 51
+R5
+R6
+r1
+!s85 0
+31
+R10
+R11
+R12
+!i113 0
+R7
+R3
+vsign_logic
+R8
+R4
+R9
+!i10b 1
+!s100 =ZoDJ]<PA6Y8mgN9hH:=O2
+Ib2NBdV0CT:J2z=C@@1SBl2
+S1
+R2
+w1783739821
+8../src/sign_logic.sv
+F../src/sign_logic.sv
+!i122 10
+L0 17 27
+R5
+R6
+r1
+!s85 0
+31
+R10
+R11
+R12
+!i113 0
+R7
+R3
+vtb_fp_adder
+R8
+R4
+R9
+!i10b 1
+!s100 <jmdRDIh3F3J[bH<n4VI30
+Ie^N>8hlCMJ;dF]O_WQ>480
+S1
+R2
+w1783711092
+8../src/tb/tb_fp_adder.sv
+F../src/tb/tb_fp_adder.sv
+!i122 10
+L0 22 110
+R5
+R6
+r1
+!s85 0
+31
+R10
+R11
+R12
+!i113 0
+R7
+R3
