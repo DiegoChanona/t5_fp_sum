@@ -1,0 +1,17 @@
+Analysis & Synthesis Status : Successful - Sat Jul 11 14:29:28 2026
+Quartus Prime Version : 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
+Revision Name : top_fp_adder
+Top-level Entity Name : top_fp_adder
+Family : Cyclone V
+Logic utilization (in ALMs) : N/A
+Total registers : 56
+Total pins : 58
+Total virtual pins : 0
+Total block memory bits : 0
+Total DSP Blocks : 0
+Total HSSI RX PCSs : 0
+Total HSSI PMA RX Deserializers : 0
+Total HSSI TX PCSs : 0
+Total HSSI PMA TX Serializers : 0
+Total PLLs : 0
+Total DLLs : 0

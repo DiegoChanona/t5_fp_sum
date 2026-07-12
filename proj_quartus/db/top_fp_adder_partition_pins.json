@@ -1,0 +1,237 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "result[0]",
+					"strict" : false
+				},
+				{
+					"name" : "result[1]",
+					"strict" : false
+				},
+				{
+					"name" : "result[2]",
+					"strict" : false
+				},
+				{
+					"name" : "result[3]",
+					"strict" : false
+				},
+				{
+					"name" : "result[4]",
+					"strict" : false
+				},
+				{
+					"name" : "result[5]",
+					"strict" : false
+				},
+				{
+					"name" : "result[6]",
+					"strict" : false
+				},
+				{
+					"name" : "result[7]",
+					"strict" : false
+				},
+				{
+					"name" : "result[8]",
+					"strict" : false
+				},
+				{
+					"name" : "result[9]",
+					"strict" : false
+				},
+				{
+					"name" : "result[10]",
+					"strict" : false
+				},
+				{
+					"name" : "result[11]",
+					"strict" : false
+				},
+				{
+					"name" : "result[12]",
+					"strict" : false
+				},
+				{
+					"name" : "result[13]",
+					"strict" : false
+				},
+				{
+					"name" : "result[14]",
+					"strict" : false
+				},
+				{
+					"name" : "result[15]",
+					"strict" : false
+				},
+				{
+					"name" : "fflags[0]",
+					"strict" : false
+				},
+				{
+					"name" : "fflags[1]",
+					"strict" : false
+				},
+				{
+					"name" : "fflags[2]",
+					"strict" : false
+				},
+				{
+					"name" : "fflags[4]",
+					"strict" : false
+				},
+				{
+					"name" : "clk",
+					"strict" : false
+				},
+				{
+					"name" : "srca[0]",
+					"strict" : false
+				},
+				{
+					"name" : "srcb[0]",
+					"strict" : false
+				},
+				{
+					"name" : "srca[10]",
+					"strict" : false
+				},
+				{
+					"name" : "srca[11]",
+					"strict" : false
+				},
+				{
+					"name" : "srca[12]",
+					"strict" : false
+				},
+				{
+					"name" : "srca[13]",
+					"strict" : false
+				},
+				{
+					"name" : "srca[14]",
+					"strict" : false
+				},
+				{
+					"name" : "srca[4]",
+					"strict" : false
+				},
+				{
+					"name" : "srca[5]",
+					"strict" : false
+				},
+				{
+					"name" : "srca[1]",
+					"strict" : false
+				},
+				{
+					"name" : "srca[2]",
+					"strict" : false
+				},
+				{
+					"name" : "srca[3]",
+					"strict" : false
+				},
+				{
+					"name" : "srca[6]",
+					"strict" : false
+				},
+				{
+					"name" : "srca[7]",
+					"strict" : false
+				},
+				{
+					"name" : "srca[8]",
+					"strict" : false
+				},
+				{
+					"name" : "srca[9]",
+					"strict" : false
+				},
+				{
+					"name" : "srcb[10]",
+					"strict" : false
+				},
+				{
+					"name" : "srcb[11]",
+					"strict" : false
+				},
+				{
+					"name" : "srcb[12]",
+					"strict" : false
+				},
+				{
+					"name" : "srcb[13]",
+					"strict" : false
+				},
+				{
+					"name" : "srcb[14]",
+					"strict" : false
+				},
+				{
+					"name" : "srcb[4]",
+					"strict" : false
+				},
+				{
+					"name" : "srcb[5]",
+					"strict" : false
+				},
+				{
+					"name" : "srcb[1]",
+					"strict" : false
+				},
+				{
+					"name" : "srcb[2]",
+					"strict" : false
+				},
+				{
+					"name" : "srcb[3]",
+					"strict" : false
+				},
+				{
+					"name" : "srcb[6]",
+					"strict" : false
+				},
+				{
+					"name" : "srcb[7]",
+					"strict" : false
+				},
+				{
+					"name" : "srcb[8]",
+					"strict" : false
+				},
+				{
+					"name" : "srcb[9]",
+					"strict" : false
+				},
+				{
+					"name" : "srca[15]",
+					"strict" : false
+				},
+				{
+					"name" : "op",
+					"strict" : false
+				},
+				{
+					"name" : "srcb[15]",
+					"strict" : false
+				},
+				{
+					"name" : "rm[2]",
+					"strict" : false
+				},
+				{
+					"name" : "rm[0]",
+					"strict" : false
+				},
+				{
+					"name" : "rm[1]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

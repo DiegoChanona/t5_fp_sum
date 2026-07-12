@@ -33,6 +33,7 @@ o-quiet -auto_acc_if_foreign -work work -g VECTOR_FILE=\"../src/tb/f16_vectors_a
 Z3 tCvgOpt 0
 n@_opt
 OL;O;2024.3;79
+R2
 vfp_add
 2../src/ppa.sv|../src/lzc.sv|../src/sign_logic.sv|../src/round_logic.sv|../src/fp_add.sv|../src/tb/tb_fp_adder.sv
 Z4 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
@@ -61,25 +62,25 @@ R3
 vfp_adder
 Z8 2../src/ppa.sv|../src/lzc.sv|../src/sign_logic.sv|../src/round_logic.sv|../src/fp_adder.sv|../src/tb/tb_fp_adder.sv
 R4
-Z9 !s110 1783750602
+Z9 !s110 1783799364
 !i10b 1
 !s100 XIZh@kF]7UVklD7GN`0HR1
 IWO<fl_VXlG>a39S4BaoOB1
 S1
 R2
-w1783750581
+w1783799333
 8../src/fp_adder.sv
 F../src/fp_adder.sv
-!i122 10
+!i122 11
 L0 1 249
 R5
 R6
 r1
 !s85 0
 31
-Z10 !s108 1783750601.000000
-Z11 !s107 ../src/tb/tb_fp_adder.sv|../src/fp_adder.sv|../src/round_logic.sv|../src/sign_logic.sv|../src/lzc.sv|../src/ppa.sv|
-Z12 !s90 -sv|../src/ppa.sv|../src/lzc.sv|../src/sign_logic.sv|../src/round_logic.sv|../src/fp_adder.sv|../src/tb/tb_fp_adder.sv|
+Z10 !s108 1783799364.000000
+!s107 ../src/tb/tb_fp_adder.sv|../src/fp_adder.sv|../src/round_logic.sv|../src/sign_logic.sv|../src/lzc.sv|../src/ppa.sv|
+Z11 !s90 -sv|../src/ppa.sv|../src/lzc.sv|../src/sign_logic.sv|../src/round_logic.sv|../src/fp_adder.sv|../src/tb/tb_fp_adder.sv|
 !i113 0
 R7
 R3
@@ -95,7 +96,7 @@ R2
 w1783652981
 8../src/lzc.sv
 F../src/lzc.sv
-!i122 10
+!i122 11
 L0 10 44
 R5
 R6
@@ -103,8 +104,8 @@ r1
 !s85 0
 31
 R10
+Z12 !s107 ../src/tb/tb_fp_adder.sv|../src/fp_adder.sv|../src/round_logic.sv|../src/sign_logic.sv|../src/lzc.sv|../src/ppa.sv|
 R11
-R12
 !i113 0
 R7
 R3
@@ -120,7 +121,7 @@ R2
 w1783711599
 8../src/ppa.sv
 F../src/ppa.sv
-!i122 10
+!i122 11
 L0 1 69
 R5
 R6
@@ -128,8 +129,8 @@ r1
 !s85 0
 31
 R10
-R11
 R12
+R11
 !i113 0
 R7
 R3
@@ -142,10 +143,10 @@ R9
 IjknMYSmHC[N45A`eAoZoi3
 S1
 R2
-w1783745506
+w1783799228
 8../src/round_logic.sv
 F../src/round_logic.sv
-!i122 10
+!i122 11
 L0 19 51
 R5
 R6
@@ -153,8 +154,8 @@ r1
 !s85 0
 31
 R10
-R11
 R12
+R11
 !i113 0
 R7
 R3
@@ -170,7 +171,7 @@ R2
 w1783739821
 8../src/sign_logic.sv
 F../src/sign_logic.sv
-!i122 10
+!i122 11
 L0 17 27
 R5
 R6
@@ -178,8 +179,8 @@ r1
 !s85 0
 31
 R10
-R11
 R12
+R11
 !i113 0
 R7
 R3
@@ -195,7 +196,7 @@ R2
 w1783711092
 8../src/tb/tb_fp_adder.sv
 F../src/tb/tb_fp_adder.sv
-!i122 10
+!i122 11
 L0 22 110
 R5
 R6
@@ -203,8 +204,8 @@ r1
 !s85 0
 31
 R10
-R11
 R12
+R11
 !i113 0
 R7
 R3
